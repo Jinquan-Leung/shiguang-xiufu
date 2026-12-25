@@ -1,0 +1,27 @@
+{
+  "name": "中國歷史知多少｜時空文物修復師",
+  "short_name": "中國歷史知多少",
+  "description": "讓小四至小六學生透過文物線索答題、修復小遊戲與香港文物足跡，認識中華歷史的互動學習應用程式。",
+  "lang": "zh-Hant-HK",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#071923",
+  "theme_color": "#0d2f3a",
+  "categories": ["education", "games", "kids"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "我的時空護照",
+      "short_name": "護照",
+      "description": "查看修復進度與分享卡",
+      "url": "./#/passport"
+    }
+  ]
+}
